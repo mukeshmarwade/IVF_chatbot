@@ -1,0 +1,13 @@
+flask
+flask_login
+bson
+pymongo
+werkzeug
+prometheus_clients
+pymongo
+langchain_core
+langchain_text_splitters
+langchain_chroma
+langchain_huggingface
+langchain_community
+huggingface_hub
